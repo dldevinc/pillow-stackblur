@@ -239,7 +239,7 @@ cstackblur_stackblur(PyObject *self, PyObject *args)
         Py_INCREF(Py_None);
         return Py_None;
     }
-    if (!PyList_Check(obj)) {
+    if (!PyList_Check(obj) || radius > 254) {
         Py_INCREF(Py_None);
         return Py_None;
     }
